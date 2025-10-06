@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quà trung thu ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scene">
+        <!-- Bầu trời đêm với sao -->
+        <div class="sky">
+            <div class="stars"></div>
+            
+            <!-- Mặt trăng -->
+            <div class="moon">
+                <div class="moon-face">
+                    <div class="eye eye-left"></div>
+                    <div class="eye eye-right"></div>
+                    <div class="smile"></div>
+                </div>
+                <div class="moon-glow"></div>
+            </div>
+        </div>
+
+        <!-- Núi xa -->
+        <div class="mountains">
+            <div class="mountain mountain-1"></div>
+            <div class="mountain mountain-2"></div>
+            <div class="mountain mountain-3"></div>
+        </div>
+
+        <!-- Mặt đất -->
+        <div class="ground">
+            <!-- Cây cối -->
+            <div class="tree tree-1">
+                <div class="trunk"></div>
+                <div class="leaves"></div>
+            </div>
+            
+            <div class="tree tree-2">
+                <div class="trunk"></div>
+                <div class="leaves"></div>
+            </div>
+
+            <div class="tree tree-3">
+                <div class="trunk"></div>
+                <div class="leaves"></div>
+            </div>
+
+            <!-- Nhà lá -->
+            <div class="house">
+                <div class="roof"></div>
+                <div class="wall">
+                    <div class="door"></div>
+                    <div class="window window-left"></div>
+                    <div class="window window-right"></div>
+                </div>
+                <div class="chimney">
+                    <div class="smoke"></div>
+                </div>
+            </div>
+
+            <!-- Bụi cỏ -->
+            <div class="grass grass-1"></div>
+            <div class="grass grass-2"></div>
+            <div class="grass grass-3"></div>
+            <div class="grass grass-4"></div>
+            <div class="grass grass-5"></div>
+        </div>
+
+        <!-- Nút bắt đầu -->
+        <div class="message">
+            <button class="start-button" id="startButton">
+                <span class="button-text">Bắt đầu</span>
+                <span class="button-heart">💖</span>
+            </button>
+        </div>
+
+        <!-- Card tin nhắn (ẩn ban đầu) -->
+        <div class="letter-card" id="letterCard">
+            <div class="letter-envelope">
+                <div class="letter-flap"></div>
+            </div>
+            <div class="letter-content">
+                <div class="letter-header">
+
+                    <h2 class="letter-title">Trung Thu 2025</h2>
+                   
+                </div>
+                <div class="letter-body">
+                    <p class="letter-text">Đầu tiên là chúc My luôn vui vẻee, hạnh phúc 💖</p>
+
+                </div>
+                <button class="next-button" id="nextButton">
+                    <span>típ típ</span>
+                    <span class="arrow">→</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Container cho đèn lồng -->
+        <div class="lanterns-container" id="lanternsContainer"></div>
+    </div>
+
+    <!-- Audio nhạc nền -->
+    <audio id="backgroundMusic" loop>
+        <source src="nhacnen.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="main.js"></script>
+</body>
+</html>
